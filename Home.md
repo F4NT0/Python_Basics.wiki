@@ -2,11 +2,11 @@
 
 **`GLOSSÁRIO:`**
 
-1. [**Tipo de Dados em Python**](https://www.github.com/F4NT0/Python_Basics/wiki/tipos_de_dados)
-2. [**Estrutura de IF/ELSE em Python**](https://www.github.com/Python_Basics/wiki/if_else)
-3. [**Como entrar dados externos em Python**](https://www.github.com/Python_Basics/wiki/input)
-4. [**Estrutura do Laço For em Python**](https://www.github.com/Python_Basics/wiki/for)
-5. [**Estrutura do Laço While em Python**](https://www.github.com/Python_Basics/wiki/while)
-6. [**Como funcionam Listas em Python**](https://www.github.com/Python_Basics/wiki/listas)
-7. [**Criando e Mexendo com Funções**](https://www.github.com/Python_Basics/wiki/funcoes)
+1. [**Tipo de Dados em Python**](https:https://www.github.com/F4NT0/Python_Basics/wiki/tipos_de_dados)
+2. [**Estrutura de IF/ELSE em Python**](https://www.github.com/F4NT0/Python_Basics/wiki/if_else)
+3. [**Como entrar dados externos em Python**](https://www.github.com/F4NT0/Python_Basics/wiki/input)
+4. [**Estrutura do Laço For em Python**](https://www.github.com/F4NT0/Python_Basics/wiki/for)
+5. [**Estrutura do Laço While em Python**](https://www.github.com/F4NT0/Python_Basics/wiki/while)
+6. [**Como funcionam Listas em Python**](https://www.github.com/F4NT0/Python_Basics/wiki/listas)
+7. [**Criando e Mexendo com Funções**](https://www.github.com/F4NT0/Python_Basics/wiki/funcoes)
 
