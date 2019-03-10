@@ -1,4 +1,4 @@
-[Página Inicial]((https://www.github.com/Python_Basics.wiki/Home.md)
+[Página Inicial](Home)
 |---|
 
 ## Como funciona o Laço For em Python
