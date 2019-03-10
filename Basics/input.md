@@ -1,3 +1,6 @@
+[Página Inicial](Home)|[Tipos de Dados](tipos_de_dados)|[**Entrada de Dados**](input)|[Listas](listas)|[For](for)|[While](while)|[if/else](if_else)|[Funções](funcoes)
+|---|---|---|---|---|---|---|---|
+
 # como fazer input em python
 
 * Utilizamos a função `input()` para poder entrar informações do usuário no seu sistema

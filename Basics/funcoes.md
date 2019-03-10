@@ -1,3 +1,7 @@
+[Página Inicial](Home)|[Tipos de Dados](tipos_de_dados)|[Entrada de Dados](input)|[Listas](listas)|[For](for)|[While](while)|[if/else](if_else)|[**Funções**](funcoes)
+|---|---|---|---|---|---|---|---|
+
+
 ## Criando Funções em Python
 
 * `Funções` são blocos de códigos nomeados,criados para fazer uma tarefa especifica

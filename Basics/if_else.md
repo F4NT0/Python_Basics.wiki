@@ -1,3 +1,6 @@
+[Página Inicial](Home)|[Tipos de Dados](tipos_de_dados)|[Entrada de Dados](input)|[Listas](listas)|[For](for)|[While](while)|[**if/else**](if_else)|[Funções](funcoes)
+|---|---|---|---|---|---|---|---|
+
 # Instruções if/else
 
 if/else é uma instrução que permite verificar qualquer condição, onde ele ele faz uma avaliação booleana (true ou false) chamada de **teste condicional**

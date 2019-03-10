@@ -1,3 +1,7 @@
+[Página Inicial](Home)|[**Tipos de Dados**](tipos_de_dados)|[Entrada de Dados](input)|[Listas](listas)|[For](for)|[While](while)|[if/else](if_else)|[Funções](funcoes)
+|---|---|---|---|---|---|---|---|
+
+
 # Arquivo de informações rápidas sobe python
 
 * colocar uma "#" faz com que toda a linha vire um comentário
