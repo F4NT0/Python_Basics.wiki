@@ -2,7 +2,7 @@
 
 **`GLOSSÁRIO:`**
 
-1. [**Tipo de Dados em Python**](https:https://www.github.com/F4NT0/Python_Basics/wiki/tipos_de_dados)
+1. [**Tipo de Dados em Python**](https://www.github.com/F4NT0/Python_Basics/wiki/tipos_de_dados)
 2. [**Estrutura de IF/ELSE em Python**](https://www.github.com/F4NT0/Python_Basics/wiki/if_else)
 3. [**Como entrar dados externos em Python**](https://www.github.com/F4NT0/Python_Basics/wiki/input)
 4. [**Estrutura do Laço For em Python**](https://www.github.com/F4NT0/Python_Basics/wiki/for)
