@@ -25,9 +25,10 @@ Os **testes condicionais** que se usa em Python são:
     * MAIOR OU IGUAL: simbolo: `>=`
 
 Podemos testar várias condições ao mesmo tempo utiizamos as seguintes palavras reservadas:
-    * Multiplos testes com `and`: **and** testa para que todos os testes das variaveis ou valores deem verdadeiro ou falso como na tabela lógica
-    * Multiplos testes com `or`: **or** teste para que pelo menos uma das variaveis ou valores sejam True para poder ser True
-
+    
+* Multiplos testes com `and`: **and** testa para que todos os testes das variaveis ou valores deem verdadeiro ou falso como na tabela lógica
+* Multiplos testes com `or`: **or** testa para que pelo menos uma das variaveis ou valores sejam True para poder ser True
+* Podemos usar o `not`: **not** recebe somente uma variavel e troca o valor booleano dela pelo seu oposto
 ### EXEMPLO DE TESTES CONDICIONAIS
 
 ```python
@@ -208,6 +209,13 @@ if a > b or a <= b: # FALSE OR  TRUE  = TRUE
 if a < b or a >= b: # TRUE  OR  FALSE = TRUE
 if a > b or a >= b: # FALSE OR  FALSE = FALSE
 
+
+# TESTE COM NOT
+
+if not 1+1 = 2:
+    print('Este print não acontece')
+else:
+    print('este print acontece')
 
 # VARIOS IFS UNICOS RODANDO EM SERIE
 

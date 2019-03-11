@@ -121,8 +121,29 @@ valor *= 2 # valor = valor * 2
 # dividindo um valor com ele mesmo
 valor = 2
 valor /= 2 # valor = valor/2
-
-
-
-
 ```
+
+### Precedencia de Operações
+
+* Assim como na matemática, existe a precedencia de operações, onde:
+  * O que vier em `Parenteses "()"` é feito primeiro
+  * Se tiver uma `exponenciação` é feito antes de todo o resto
+  * Se tiver `multiplicação` e `divisão`, multiplicação é feita antes da divisão
+  * Se tiver `Adição` e `Subtração`, adição é feita antes da subtração
+* **Ordem Completa**: Parenteses > Exponenciação > Multiplicação > Divisão > Adição > Subtração
+
+```python
+#1
+5 + 3 * 6/ (8-5)** 2
+#2
+5 + 3 * 6 / 3 ** 2 
+#3
+5 + 3 * 6 / 9
+#4
+5 + 18 / 9
+#5
+5 + 2
+#6
+7
+```
+
