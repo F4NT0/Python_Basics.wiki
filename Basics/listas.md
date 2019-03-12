@@ -32,7 +32,7 @@ valores = ['Nome',12,3.5]
 
 * Podemos percorrer uma lista de 2 formas:
   * **Chamando uma posição especifica da lista**: toda lista começa com a `posição zero`, e se queremos pegar um elemento de uma posição especifica da lista temos que chamar a posição entre colchetes uma por uma 
-  * **Criando um Laço For para imprimir o valor das posições**: desta forma criamos um laço que definimos um `range()` a uma variavel que ira andar pela lista ou iremos criar uma variavel que chama elemento por elemento
+  * **Criando um Laço For para imprimir o valor das posições**: desta forma criamos um laço que definimos um `range()` a uma variavel que ira andar pela lista ou iremos criar uma variavel que chama elemento por elemento, esta variavel é o nome no singular da lista no plural para facilitar o entendimento
 
 * Exemplo:
 
@@ -127,99 +127,86 @@ def adicina_posicao(lista,valor,posicao):
 # Chamando as funções
 numeros = []
 
-adiciona_final(1,numeros)
+adiciona_final(1,numeros) # saida: Adicionado um valor!
+adiciona_posicao(numeros,2,1) # saida: Adicionado um valor!
 
+print(numeros) # saida: [1,2]
 ```
 
 
+### Removendo valores da Lista
 
+* Iremos utilizar uma função chamada `pop()`, que passando como parametro uma posição ele irá retirar o elemento da posição especifica.
+  * Se não passar uma posicao especifica, ele irá remover o ultimo elemento da lista
 
-
+* Podemos retirar elementos usando a função `remove()` que dizemos exatamente qual elemento retirar e ele procura em cada posição onde este elemento se encontra
+  
 ```python
 
+numeros = [1,2,3,4,5]
 
-# 2) ADICIONANDO ELEMENTOS NA LISTA
+# Retirando com pop()
+elemento_retirado = numeros.pop(0)
+print(elemento_retirado) # Saida: 1
+print(numeros) # saida: [2,3,4,5]
 
-# Concatenando um novo elemento no fim da lista
-nomes = ['nome1','nome2']
-nomes.append('nome3')
-# lista fica: lista2 = ['nome1','nome2','nome3']
+elemento_retirado_2 = numeros.pop()
+print(elemeto_retirado_2) # Saida: 5
+print(numeros) # saida: [2,3,4]
 
-# 3) RETIRANDO ELEMENTOS DA LISTA
+# Retirando com remove()
+numeros.remove(2)
 
-# Com o método pop() podemos retirar elementos da lista
-nomes = ['nome1','nome2','nome3']
+print(numeros) # saida: [3,4]
+```
 
-# 3.1) RETIRANDO SEMPRE O ULTIMO ELEMENTO
-retirando_elemento = nomes.pop()
-# lista2 fica: lista2 = ['nome1','nome2']
-# podemos imprimir o elemento retirado
-print(retirando_elemento)
+### Descobrindo o tamanho de uma Lista
 
-# 3.2) RETIRANDO QUALQUER ELEMENTO
-retirando_primeiro_elemento = nomes.pop(0)
-# lista fica: lista2 = ['nome2','nome3']
-retirando_segundo_elemento = nomes.pop(1)
-# lista fica: lista2 = ['nome3']
-# em um vetor e lista a posição começa em zero
+* É bem simples descobrir o tamanho de uma lista, utilizamos o método `len()` para poder descobrir o tamanho da lista(numero de elementos internos)
 
-# 3.3) REMOVENDO UM ELEMENTO ESPECIFICO
-nomes_2 = ['nome1','nome2','nome3']
-nomes_2.remove('nome1')
-# lista fica: lista3 = ['nome2','nome3']
+```python
+numeros = [1,2,3,4,5,6]
+tamanho = len(numeros)
+print(tamanho) # Saida: 6
+```
 
-# 4) ORDENANDO UMA LISTA
+### Ordenando uma Lista 
 
-# 4.1) ORDENANDO DE FORMA DEFINITIVA EM ORDEM ALFABETICA
-# usamos o método sort() para ordenar a lista
+* Se quisermos ordenar em ordem alfabetica ou numerica, podemos usar a função `sort()` para poder arrumar
+* Se quisermos ordenar os elementos de ordem inversa, podemos usar a função `reverse()`
 
+```python
+# Testando o método sort()
 letras = ['b','a','d','c']
 letras.sort()
-# lista fica: letras = ['a','b','c','d']
+print(letras) # Saida: [a,b,c,d]
 
-# 4.2) EXIBINDO UMA LISTA EM ORDEM INVERSA
-# usamos o metodo reverse() para inverter a lista
-letras_reversas = ['d','c','b','a']
-letras_reversas.reverse()
-# lista fica: letras_reversas = ['a','b','c','d']
-
-# 5) DESCOBRINDO O TAMANHO DA LISTA
-# usamos o metodo len(lista) para descobrir o tamanho
-numeros_2 = ['1','2','3','4']
-tamanho = len(numeros_2)
-print(tamanho)
-# saida vai ser: 4
-
-# 6) PERCORRENDO A LISTA COM UM LAÇO FOR
-
-# o laço for funciona da seguinte forma:
-#     a) colocamos a palavra for no inicio
-#     b) criamos uma variavel que ira extrair um elemento da lista
-#     c) dizemos de qual lista queremos retirar um elemento
-#     d) enquanto existir elementos na lista, ele vai continuar na lista
-magicos = ['merlin','gandalf','saruman']
-for magico in magicos:
-    print(magico)
-# se lê: para cada mágico da lista mágicos, imprima o mágico desejado
+# Testando o método reverse()
+letras = ['a','b','c','d']
+letras.reverse()
+print(letras) # Saida: [d,c,b,a]
+```
 
 
-# 7) TRABALHANDO COM PARTE DE UMA LISTA
+# Trabalhando com partes de uma lista
 
+* Com python podemos dividir uma lista de forma muito simples
+* Podemos criar novas listas facilmente usando um limitador para dizer até onde vai a lista desejada
+* construção de um limitador: `lista[posicao inicial: posicao final]`
+  * se quiser pegar tudo do inicio e ir ate uma posicao especifica: `lista[:pf]`
+  * se quiser pegar de uma posicao e ir ate o fim: `lista[2:]`
+  * Se quisermos pegar a lista toda de uma vez , definimos vazio de todos os lados: `lista[:]`
 
-# Podemos definir os limites de uma lista com [:]
-# Estrutura: lista[PosicaoInicial:PosicaoFinal]
-numeros = ['1','2','3','4','5']
-print(numeros[0:3]) # Saída: ['1','2','3']
-# se não definir a posição inicial, ele começa do inicio
-print(numeros[:3]) # Saída: ['1','2','3']
-# se não definir a posição final, ele vai até o final
-print(numeros[0:]) # Saída: ['1','2','3','4','5']
-print(numeros[3:]) # Saída: ['3','4','5']
+```python
+numeros = [1,2,3,4,5,6]
 
-# 8) COPIANDO UMA LISTA INTEIRA
+print(numeros[1:3]) # Saida: [2,3,4]
+print(numeros[:4])  # Saida: [1,2,3,4,5]
+print(numeros[1:])  # Saida: [2,3,4,5,6]
 
-# podemos copiar uma lista inteira com o limitador da lista
-numeros = ['1','2','3','4']
-numeros_2 = numeros[:] # ele irá copiar toda a lista para a outra
-# não podemos fazer a copia de outra forma
+nova_lista = numeros[1:3]
+print(nova_lista) # Saida: [2,3,4]
+
+copia_lista = numeros[:]
+print(copia_lista) 
 ```
