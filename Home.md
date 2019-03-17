@@ -9,4 +9,5 @@
 5. [**Estrutura do Laço While em Python**](https://www.github.com/F4NT0/Python_Basics/wiki/while)
 6. [**Como funcionam Listas em Python**](https://www.github.com/F4NT0/Python_Basics/wiki/listas)
 7. [**Criando e Mexendo com Funções**](https://www.github.com/F4NT0/Python_Basics/wiki/funcoes)
-
+8. [**Abrindo e Lendo arquivos**](https://www.github.com/F4NT0/Python_Basics/wiki/arquivos)
+9. [**Tratamento de Exceções**](https://www.github.com/F4NT0/Python_Basics/wiki/tratamento_erros)
