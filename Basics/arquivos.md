@@ -66,13 +66,23 @@ linha = arquivo.readlines()
 arquivo.close()
 ```
 
-* ou usamos um for para ler:
+* podemos usar um for para ler tambem:
 
 ```python
 arquivo = open('texto.txt','r')
 for linha in arquivo:
     print(linha)
 arquivo.close()
+```
+
+* Podemos ler tambem toda a informação de um arquivo com a contrução `with...as...` onde podemos fazer com que o usuário diga o nome do arquivo
+
+```python
+arquivo = input('Digite o nome do arquivo: ')
+
+with open(arquivo) as arq:
+    texto = arq.read()
+print(texto)
 ```
 
 **4)  Escrevendo em um arquivo**
@@ -87,4 +97,3 @@ arquivo = open('texto.txt','r')
 arquivo.write(str(valor) + ' ' + str(valor_2)) # 1 20
 arquivo.close()
 ```
-
