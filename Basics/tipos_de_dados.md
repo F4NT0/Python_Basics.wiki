@@ -60,6 +60,14 @@ resto = 4 % 2  # o valor va variavel será zero, porque não tem resto
 resto_segundo = 5 % 3 # o valor da variavel será 1 devido que sobra 1 da divisão
 ```
 
+### Usando None
+
+* `None` é utilizado na ausencia de valores
+* na maioria das linguagens é utilizado o Null
+```python
+variavel = None
+```
+
 ### Trabalhando com Strings
 
 ```python

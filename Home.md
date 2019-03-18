@@ -11,3 +11,4 @@
 7. [**Criando e Mexendo com Funções**](https://www.github.com/F4NT0/Python_Basics/wiki/funcoes)
 8. [**Abrindo e Lendo arquivos**](https://www.github.com/F4NT0/Python_Basics/wiki/arquivos)
 9. [**Tratamento de Exceções**](https://www.github.com/F4NT0/Python_Basics/wiki/tratamento_erros)
+10. [**Criando e Alterando dicionarios**](https://www.github.com/F4NT0/Python_Basics/wiki/dicionarios)
